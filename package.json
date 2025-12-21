@@ -4,6 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "dev:storybook": "run storybook",
+    "build:jar": "run build-keycloak-theme",
+    "test:keycloak": "npx keycloakify start-keycloak",
     "postinstall": "keycloakify sync-extensions",
     "dev": "vite",
     "build": "tsc -b && vite build",
